@@ -5,8 +5,10 @@
   "homepage": "https://ionicframework.com/",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
+    "start": "ionic serve",
+    "start:qa": "ionic serve --configuration qa",
     "build": "ng build",
+    "build:qa": "ng build  --configuration qa",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "lint": "ng lint"
